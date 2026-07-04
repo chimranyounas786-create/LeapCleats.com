@@ -1,0 +1,68 @@
+.calibre {
+  display: block;
+  font-size: 0.75em;
+  margin-bottom: 0;
+  margin-left: 5pt;
+  margin-right: 5pt;
+  margin-top: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+.calibre1 {
+  display: block;
+  margin-top: 40px;
+  text-align: center;
+}
+.calibre2 {
+  height: auto;
+  width: auto;
+}
+.calibre3 {
+  padding-right: 20px;
+}
+.calibre4 {
+  display: block;
+  font-size: 2.66667em;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 0.67em;
+  margin-left: 0;
+  margin-right: 0;
+  margin-top: 0.67em;
+  page-break-before: always;
+  text-align: center;
+}
+.calibre5 {
+  display: block;
+  font-size: 1.33333em;
+  line-height: 30px;
+  margin-bottom: 50px;
+  margin-left: 0;
+  margin-right: 0;
+  margin-top: 1em;
+  text-align: center;
+}
+.calibre6 {
+  display: block;
+}
+.calibre7 {
+  border-bottom-color: currentColor;
+  border-bottom-style: inset;
+  border-bottom-width: 1px;
+  border-left-color: currentColor;
+  border-left-style: inset;
+  border-left-width: 1px;
+  border-right-color: currentColor;
+  border-right-style: inset;
+  border-right-width: 1px;
+  border-top-color: currentColor;
+  border-top-style: inset;
+  border-top-width: 1px;
+  color: gray;
+  display: block;
+  height: 2px;
+  margin-bottom: 0.5em;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 0.5em;
+}
